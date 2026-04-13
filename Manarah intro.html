@@ -1,0 +1,1113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manarah United Medical Development | Premium Dental & Medical Supplies</title>
+   
+    <style>
+        :root {
+            --primary: #1B365D;
+            --accent: #E8A317;
+            --light: #F7F5EF;
+            --gray: #2A2A2A;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .page {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, rgba(0,75,141,0.90), rgba(0,168,204,0.90)), url('https://images.unsplash.com/photo-1580281657527-47d4d1a6f2b5?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .cover-logo {
+            width: 280px;
+            margin-bottom: 30px;
+            filter: drop-shadow(0 4px 8px rgba(0,0,0,0.2));
+        }
+
+        h1 {
+            font-size: 42px;
+            margin: 15px 0 10px;
+            color: white;
+        }
+
+        h3 {
+            font-size: 22px;
+            color: #ddd;
+            margin-bottom: 40px;
+        }
+
+        .enter-btn {
+            padding: 16px 36px;
+            background: var(--accent);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 19px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,102,153,0.3);
+        }
+
+        .enter-btn:hover {
+            background: #005577;
+            transform: translateY(-3px);
+        }
+
+        .section {
+            padding: 80px 40px;
+            background: white;
+        }
+
+        .index-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .index-header h2 {
+            color: var(--primary);
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .company-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .company-card {
+            background: white;
+            padding: 30px 20px;
+            border-radius: 14px;
+            text-align: center;
+            text-decoration: none;
+            color: var(--primary);
+            font-size: 19px;
+            font-weight: 600;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+            transition: all 0.35s ease;
+            border: 1px solid #e6eef5;
+        }
+
+        .company-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+            color: var(--accent);
+        }
+
+        .company-page {
+            padding: 60px 40px;
+            background: #f9f9f9;
+        }
+
+        .company-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .company-header img {
+            width: 350px;
+            height: auto;
+            margin-bottom: 20px;
+        }
+
+        .company-header h1 {
+            color: var(--primary);
+            font-size: 38px;
+            margin: 0;
+        }
+
+        .company-content {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            color: var(--primary);
+            border-bottom: 3px solid var(--accent);
+            padding-bottom: 12px;
+            margin-top: 50px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .pros {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 15px;
+            margin: 30px 0;
+        }
+
+        .pros li {
+            background: white;
+            padding: 18px 22px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+            font-size: 17px;
+            list-style: none;
+            border-left: 4px solid var(--accent);
+            box-shadow: inset 0 0 8px rgba(232,163,23,0.25);
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+            border: 1px solid #e6eef5;
+        }
+
+        .product-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+        }
+
+        .product-info {
+            padding: 18px;
+            text-align: center;
+        }
+
+        .back-btn {
+            display: inline-block;
+            padding: 14px 36px;
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: 0.3s ease;
+            box-shadow: 0 4px 12px rgba(0,75,141,0.3);
+        }
+
+        .back-btn:hover {
+            background: var(--accent);
+            transform: translateY(-3px);
+        }
+
+        /* NEW BUTTON ROW */
+        .action-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 50px;
+        }
+
+        .catalogue-btn {
+            padding: 14px 32px;
+            background: var(--accent);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 17px;
+            transition: 0.3s ease;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .catalogue-btn:hover {
+            background: var(--primary);
+            transform: translateY(-3px);
+        }
+
+    </style>
+</head>
+<body>
+
+<!-- ======================= COVER PAGE ======================= -->
+<div class="page" id="cover">
+    <img src="https://res.cloudinary.com/divddpyuj/image/upload/v1774882068/A2_s5nszo.png">
+    <h1>United Manarah Medical Development Est.</h1>
+    <h3 style="margin-bottom:5px;">Premium Dental • Medical • Pharmaceutical Supplies</h3>
+    <h4 style="margin-top:0;">Dr. Emam Younis • 0590794265 • nupco@umdco.com.sa</h4> 
+    <a href="#index" class="enter-btn">Explore Our Partners</a>
+</div>
+
+<!-- ======================= INDEX PAGE ======================= -->
+<div id="index" class="section">
+    <div class="index-header">
+        <h2>Our Trusted Global Partners</h2>
+        <p style="font-size:18px; max-width:700px; margin:0 auto; color:#555;">
+            We proudly represent world-class manufacturers delivering excellence in dental, orthodontic, and medical supplies.
+        </p>
+    </div>
+
+    <div class="company-grid">
+        <a class="company-card" href="#medesy">Medesy (Italy)</a>
+        <a class="company-card" href="#orthotechnology">Orthotechnology (USA)</a>
+        <a class="company-card" href="#moralli">Moralli (Brazil)</a>
+        <a class="company-card" href="#aditek">Aditek (Brazil)</a>
+        <a class="company-card" href="#thomas">Thomas (France)</a>
+        <a class="company-card" href="#perfect">Perfect (China)</a>
+        <a class="company-card" href="#diaswiss">Diaswiss (Switzerland)</a>
+        <a class="company-card" href="#metabiomed">MetaBiomed (South Korea)</a>
+        <a class="company-card" href="#vocadent">Vocadent (Germany)</a>
+        <a class="company-card" href="#major">Major (Italy)</a>
+        <a class="company-card" href="#torvm">TorVM (Russia)</a>
+        <a class="company-card" href="#leone">Leone (France)</a>
+        <a class="company-card" href="#sagemax">Sagemax (USA)</a>
+        <a class="company-card" href="#coxo">COXO (China)</a>
+        <a class="company-card" href="#woodpecker">Woodpecker (China)</a>
+    </div>
+</div>
+<!-- ======================= COMPANY PAGES ======================= -->
+
+<!-- MEDESY -->
+<div id="medesy" class="company-page">
+    <div class="company-header">
+        <img src="https://res.cloudinary.com/divddpyuj/image/upload/v1774882453/MEDESY_pp6x6j.png" alt="Medesy Logo">
+        <h1>Italy</h1>
+        <p style="font-size:18px; color:#006699;">Italian Excellence in Surgical & Dental Instruments</p>
+    </div>
+
+    <div class="company-content">
+        <h2>About Medesy</h2>
+        <p>Premium Italian manufacturer of surgical and dental instruments known for precision, durability, and ergonomic craftsmanship.</p>
+
+        <h2>Key Advantages</h2>
+        <ul class="pros">
+            <li>Superior Italian stainless steel</li>
+            <li>Ergonomic lightweight designs</li>
+            <li>High precision for atraumatic procedures</li>
+            <li>Long-lasting cutting performance</li>
+            <li>Wide range for surgery and general dentistry</li>
+        </ul>
+
+        <h2>Top 3 Products</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://www.medesy.it/site/wp-content/uploads/2023/01/Immagine_testata_2500slashSET-10_header-768x768.png">
+                <div class="product-info">
+                    <h3>Extraction Forceps</h3>
+                    <p>Sharp, durable, excellent grip and precision.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://www.medesy.it/site/wp-content/uploads/2023/03/Immagine_thumbnail_877slashHK4_card.jpg">
+                <div class="product-info">
+                    <h3>Periosteal Elevators</h3>
+                    <p>Smooth, sharp edges for clean flap elevation.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://www.medesy.it/site/wp-content/uploads/2023/03/Immagine_thumbnail_1675slash3_card.jpg">
+                <div class="product-info">
+                    <h3>Composite Modeling Kit</h3>
+                    <p>Titanium-coated tools for perfect shaping.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="action-row">
+            <a href="#index" class="back-btn">← Back to Partners</a>
+            <a class="catalogue-btn" href="https://www.mediafire.com/file/ve2ng8fs9u940ik/Tools_-_MEDESY.pdf/file" target="_blank">📘 View Catalogue</a>
+        </div>
+    </div>
+</div>
+
+
+<!-- ORTHOTECHNOLOGY -->
+<div id="orthotechnology" class="company-page">
+    <div class="company-header">
+        <img src="https://res.cloudinary.com/divddpyuj/image/upload/v1774944246/Ortho-Technology_wnj4wr.png">
+        <h1>USA</h1>
+    </div>
+
+    <div class="company-content">
+        <h2>About Orthotechnology</h2>
+        <p>Leading orthodontic manufacturer offering complete solutions from brackets to elastomerics with a focus on efficiency and aesthetics.</p>
+
+        <h2>Key Advantages</h2>
+        <ul class="pros">
+            <li>Advanced self-ligating systems</li>
+            <li>High-quality NiTi and SS archwires</li>
+            <li>Reliable elastomerics with strong memory</li>
+            <li>Full orthodontic accessory line</li>
+            <li>Consistent American manufacturing quality</li>
+        </ul>
+
+        <h2>Top 3 Products</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://res.cloudinary.com/divddpyuj/image/upload/v1775540255/Pinnacle-Bracket-600x600_y4riol.jpg">
+                <div class="product-info">
+                    <h3>Pinnacle</h3>
+                    <p>Low Profile Smooth Facial Contours.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://res.cloudinary.com/divddpyuj/image/upload/v1775540347/2005-101-600x600_yuoulb.jpg">
+                <div class="product-info">
+                    <h3>Premium Archwires</h3>
+                    <p>Superelastic NiTi and stainless steel.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://res.cloudinary.com/divddpyuj/image/upload/v1775540296/Maximum-Power-Chain-400x400_fasklv.jpg">
+                <div class="product-info">
+                    <h3>Elastomeric Chains</h3>
+                    <p>High elasticity and color stability.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="action-row">
+            <a href="#index" class="back-btn">← Back to Partners</a>
+            <a class="catalogue-btn" href="https://www.mediafire.com/file/4e2nhgsqlezpado/Orthodontics_-_OrthoTechnology_.pdf/file" target="_blank">📘 View Catalogue</a>
+        </div>
+    </div>
+</div>
+
+
+<!-- MORELLI -->
+<div id="moralli" class="company-page">
+    <div class="company-header">
+        <img src="https://res.cloudinary.com/divddpyuj/image/upload/v1774945336/Morelli_dxdcls.png">
+        <h1>Brazil</h1>
+    </div>
+
+    <div class="company-content">
+        <h2>About Morelli</h2>
+        <p>One of Brazil’s largest orthodontic manufacturers, known for reliable, affordable, and globally distributed orthodontic systems.</p>
+
+        <h2>Key Advantages</h2>
+        <ul class="pros">
+            <li>Wide range of brackets, wires, and accessories</li>
+            <li>Competitive pricing with strong quality</li>
+            <li>Trusted by orthodontists worldwide</li>
+            <li>Strong export presence</li>
+            <li>Durable elastics and wires</li>
+        </ul>
+
+        <h2>Top 3 Products</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://www.wholedent.com/cdn/shop/files/morelli-crni-stainless-steel-rectangular-archwire-orthodontic-wire-974.jpg?v=1757682070&width=400">
+                <div class="product-info">
+                    <h3>Stainless Steel Archwire</h3>
+                    <p>High stiffness and corrosion resistance.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://www.firstdentalsupplies.com/cdn/shop/files/nickel-titanium-universal-form-archwires.png?v=1770069809&width=540">
+                <div class="product-info">
+                    <h3>NiTi Archwires</h3>
+                    <p>Superelastic performance in multiple shapes.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://www.wholedent.com/cdn/shop/files/morelli-intraoral-latex-elastics-orthodontic-elastic-812.jpg?v=1771173924&width=400">
+                <div class="product-info">
+                    <h3>Latex Elastics</h3>
+                    <p>High elasticity and durability.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="action-row">
+            <a href="#index" class="back-btn">← Back to Partners</a>
+            <!-- No catalogue provided -->
+        </div>
+    </div>
+</div>
+
+
+<!-- ADITEK -->
+<div id="aditek" class="company-page">
+    <div class="company-header">
+        <img src="https://res.cloudinary.com/divddpyuj/image/upload/v1774944505/Aditek_kqlmlj.png">
+        <h1>Brazil</h1>
+    </div>
+
+    <div class="company-content">
+        <h2>About Aditek</h2>
+        <p>Innovative orthodontic company known for EasyClip+ self-ligating technology and high-performance archwires.</p>
+
+        <h2>Key Advantages</h2>
+        <ul class="pros">
+            <li>Advanced passive self-ligation</li>
+            <li>Smooth sliding mechanics</li>
+            <li>Heat-activated and superelastic wires</li>
+            <li>Excellent patient comfort</li>
+            <li>Strong global reputation</li>
+        </ul>
+
+        <h2>Top 3 Products</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://www.dentaltix.com/en/sites/default/files/styles/large/public/easyclip_passivo_93.jpg?itok=g_-6D-2i">
+                <div class="product-info">
+                    <h3>EasyClip+ Brackets</h3>
+                    <p>Advanced passive self-ligating system.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://www.dentaltix.com/en/sites/default/files/styles/large/public/arcosthermalniti.jpg?itok=nuVoY2QM">
+                <div class="product-info">
+                    <h3>Thermal NiTi Wires</h3>
+                    <p>Heat-activated for gentle movement.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://www.dentaltix.com/en/sites/default/files/styles/large/public/vector_roth_29.jpg?itok=LxO5mKRi">
+                <div class="product-info">
+                    <h3>Vector Metal Brackets</h3>
+                    <p>Versatile system for multiple techniques.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="action-row">
+            <a href="#index" class="back-btn">← Back to Partners</a>
+            <a class="catalogue-btn" href="https://www.mediafire.com/file/ua8fykz8er3arqn/Orthodontics_-_Aditek_.pdf/file" target="_blank">📘 View Catalogue</a>
+        </div>
+    </div>
+</div>
+
+
+<!-- THOMAS -->
+<div id="thomas" class="company-page">
+    <div class="company-header">
+        <img src="https://res.cloudinary.com/divddpyuj/image/upload/v1774945528/Thomas_sjhby5.png" alt="Thomas Logo">
+        <h1>France</h1>
+    </div>
+
+    <div class="company-content">
+        <h2>About Thomas</h2>
+        <p>French manufacturer specializing in high-precision endodontic hand instruments.</p>
+
+        <h2>Key Advantages</h2>
+        <ul class="pros">
+            <li>Excellent flexibility and cutting efficiency</li>
+            <li>High-quality stainless steel</li>
+            <li>Reliable shaping performance</li>
+            <li>Trusted by endodontists globally</li>
+        </ul>
+
+        <h2>Top 3 Products</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://dentalproduct.ua/files/products/6077_1.800x600.jpg.webp" alt="K-Files">
+                <div class="product-info">
+                    <h3>K-Files</h3>
+                    <p>Precision hand files for canal preparation.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://dentalproduct.ua/files/products/5955_1.800x600.jpg.webp" alt="Barbed Broaches">
+                <div class="product-info">
+                    <h3>Barbed Broaches</h3>
+                    <p>Effective tools for pulp tissue removal.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://dentalproduct.ua/files/products/5950.800x600.jpg.webp" alt="Finger Pluggers">
+                <div class="product-info">
+                    <h3>Finger Pluggers</h3>
+                    <p>Accurate condensation of filling materials.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="action-row">
+            <a href="#index" class="back-btn">← Back to Partners</a>
+            <a class="catalogue-btn" href="https://www.mediafire.com/file/lu2jp5qrhlw0un9/Manual_Files_Thomas.pdf/file" target="_blank">📘 View Catalogue</a>
+        </div>
+    </div>
+</div>
+
+
+<!-- PERFECT -->
+<div id="perfect" class="company-page">
+    <div class="company-header">
+        <img src="https://res.cloudinary.com/divddpyuj/image/upload/v1774945406/perfect_hnejwg.png" alt="Perfect Logo">
+        <h1>China</h1>
+    </div>
+
+    <div class="company-content">
+        <h2>About Perfect</h2>
+        <p>Manufacturer of rotary endodontic systems and endodontic motors offering strong performance at competitive pricing.</p>
+
+        <h2>Key Advantages</h2>
+        <ul class="pros">
+            <li>Heat-treated NiTi rotary systems</li>
+            <li>High cyclic fatigue resistance</li>
+            <li>Affordable and reliable performance</li>
+            <li>Full endodontic accessory line</li>
+        </ul>
+
+        <h2>Top 3 Products</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://www.dental-perfect.com/uploads/files/20240914/b93e39ae9e1e24c4e18545e798d97777.jpg" alt="T-Flex Files">
+                <div class="product-info">
+                    <h3>T-Flex Rotary Files</h3>
+                    <p>Flexible heat-treated NiTi files for curved canals.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://www.dental-perfect.com/uploads/files/20240914/9719cfbf0ab3df46aa5eda911c9d4025.jpg" alt="TG6 System">
+                <div class="product-info">
+                    <h3>TG6 Protaper-Style System</h3>
+                    <p>Efficient shaping sequence for predictable preparation.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://www.dental-perfect.com/uploads/images/20260316/acaca7e553318dd2cd1654d78cf70eda.jpg" alt="EndoMaster Motor">
+                <div class="product-info">
+                    <h3>EndoMaster Motor</h3>
+                    <p>Brushless endodontic motor with integrated apex locator.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="action-row">
+            <a href="#index" class="back-btn">← Back to Partners</a>
+            <a class="catalogue-btn" href="https://www.mediafire.com/file/npajvxwu3lendub/Rotary_Files_-_Perfect.pdf/file" target="_blank">📘 View Catalogue</a>
+        </div>
+    </div>
+</div>
+
+
+<!-- DIASWISS -->
+<div id="diaswiss" class="company-page">
+    <div class="company-header">
+        <img src="https://res.cloudinary.com/divddpyuj/image/upload/v1774944645/DIASWISS_chf0iy.png" alt="Diaswiss Logo">
+        <h1>Switzerland</h1>
+    </div>
+
+    <div class="company-content">
+        <h2>About Diaswiss</h2>
+        <p>Swiss manufacturer of premium diamond and carbide burs for clinical and laboratory use.</p>
+
+        <h2>Key Advantages</h2>
+        <ul class="pros">
+            <li>Swiss precision and consistency</li>
+            <li>Long lifespan and high cutting efficiency</li>
+            <li>Wide range of shapes and grits</li>
+            <li>Ideal for zirconia, ceramics, and alloys</li>
+        </ul>
+
+        <h2>Top 3 Products</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://diaswiss.ch/images/bilder/lab/A1-D.jpg" alt="Cavity Set">
+                <div class="product-info">
+                    <h3>Cavity Set</h3>
+                    <p>Homogeneous diamond coating and smooth cutting performance.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://diaswiss.ch/images/bilder/lab/C1-A.jpg" alt="Carbide Burs">
+                <div class="product-info">
+                    <h3>Carbide Burs</h3>
+                    <p>High-performance burs for lab and clinical work.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://diaswiss.ch/images/bilder/lab/D5-B.jpg" alt="Diamond Burs">
+                <div class="product-info">
+                    <h3>Diamond Burs</h3>
+                    <p>Durable, efficient, low-heat tooth preparation.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="action-row">
+            <a href="#index" class="back-btn">← Back to Partners</a>
+            <a class="catalogue-btn" href="https://www.mediafire.com/file/bp8lh9mjige7zsg/Burs_DIASWISS.pdf/file" target="_blank">📘 View Catalogue</a>
+
+
+
+        </div>
+    </div>
+</div>
+
+
+<!-- META BIOMED -->
+<div id="metabiomed" class="company-page">
+    <div class="company-header">
+        <img src="https://res.cloudinary.com/divddpyuj/image/upload/v1774944939/Meta_xpykgd.png" alt="MetaBiomed Logo">
+        <h1>South Korea</h1>
+    </div>
+
+    <div class="company-content">
+        <h2>About MetaBiomed</h2>
+        <p>Global leader in dental biomaterials, especially bioceramic sealers and obturation materials.</p>
+
+        <h2>Key Advantages</h2>
+        <ul class="pros">
+            <li>Advanced bioceramic technology</li>
+            <li>Excellent sealing and biocompatibility</li>
+            <li>High radiopacity</li>
+            <li>Proven global clinical success</li>
+        </ul>
+
+        <h2>Top 3 Products</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://www.meta-biomed.com/img/dental/ceraseal.jpg" alt="Bioceramic Sealer">
+                <div class="product-info">
+                    <h3>Ceraseal Bioceramic Sealer</h3>
+                    <p>Hydrophilic sealer with excellent sealing ability.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://www.meta-biomed.com/img/dental/gutta_percha_point.jpg" alt="Gutta Percha Points">
+                <div class="product-info">
+                    <h3>Gutta Percha Points</h3>
+                    <p>Precision-matched cones for obturation.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://www.meta-biomed.com/img/dental/eq-v.jpg" alt="Meta MTA">
+                <div class="product-info">
+                    <h3>EQ-V</h3>
+                    <p>Endodontic Obturation System.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="action-row">
+            <a href="#index" class="back-btn">← Back to Partners</a>
+            <a class="catalogue-btn" href="https://www.mediafire.com/file/3nj8jkcw11g4ij6/Restorative_-_Meta_Biomed.pdf/file" target="_blank">📘 View Catalogue</a>
+        </div>
+    </div>
+</div>
+
+
+<!-- VOCADENT -->
+<div id="vocadent" class="company-page">
+    <div class="company-header">
+        <img src="https://res.cloudinary.com/divddpyuj/image/upload/v1774946026/Vocadent_atcjnm.png" alt="Vocadent Logo">
+        <h1>Germany</h1>
+    </div>
+
+    <div class="company-content">
+        <h2>About Vocadent</h2>
+        <p>German manufacturer specializing in restorative and endodontic materials with a focus on reliability and clinical efficiency.</p>
+
+        <h2>Key Advantages</h2>
+        <ul class="pros">
+            <li>High-quality restorative materials</li>
+            <li>Reliable endodontic sealers</li>
+            <li>German manufacturing standards</li>
+            <li>Consistent clinical performance</li>
+        </ul>
+
+        <h2>Top 3 Products</h2>
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="https://res.cloudinary.com/divddpyuj/image/upload/v1775008288/111_vytp8w.png" alt="Universal bond">
+                <div class="product-info">
+                    <h3>Universal Bond</h3>
+                    <p>One‑bottle adhesive, high bond strength.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://res.cloudinary.com/divddpyuj/image/upload/v1775008301/1_l2wr78.png" alt="Z Flow Core">
+                <div class="product-info">
+                    <h3>Z Flow Core</h3>
+                    <p>Dual‑cure core build‑up composite.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://res.cloudinary.com/divddpyuj/image/upload/v1775008313/11_rdifbz.png" alt="Nano Fill">
+                <div class="product-info">
+                    <h3>Nano Fill</h3>
+                    <p>High strength, excellent wear resistance.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="action-row">
+            <a href="#index" class="back-btn">← Back to Partners</a>
+            <!-- No catalogue provided -->
+        </div>
+    </div>
+</div>
+
+
+<!-- MAJOR -->
+<div id="major" class="company-page">
+    <div class="company-header">
+        <img src="https://res.cloudinary.com/divddpyuj/image/upload/v1774944898/Major_sdocno.png" alt="Major Logo">
+        <h1>Italy</h1>
+    </div>
+
+    <div class="company-content">
+        <h2>About Major</h2>
+        <p>Italian manufacturer of impression materials and laboratory silicones known for accuracy and stability.</p>
+
+        <h2>Key Advantages</h2>
+        <ul class="pros">
+            <li>High detail reproduction</li>
+            <li>Excellent dimensional stability</li>
+            <li>Fast setting options</li>
+            <li>Suitable for CAD/CAM workflows</li>
+        </ul>
+
+        <h2>Top 3 Products</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://dentstore.com/59068-zoom_default/ormaplus-neo-monophase-2-x-50ml-major-dental.webp">
+                <div class="product-info">
+                    <h3>Ormaplus Monophase</h3>
+                    <p>Fast-setting, accurate monophase impression material.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://souq.dental/_next/image?url=https%3A%2F%2Fmedia.souq.dental%2Fproducts%2F68e7d15bce887773cf1c06e2_images_0.webp&w=640&q=75">
+                <div class="product-info">
+                    <h3>Ormakit Light</h3>
+                    <p>High flow, excellent tear resistance.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://dentstore.com/59065-zoom_default/ormaplus-neo-gum-hard-2-x-50-ml-major-dental.webp">
+                <div class="product-info">
+                    <h3>Ormaplus Neo Gum</h3>
+                    <p>High-precision silicone for gingival masks.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="action-row">
+            <a href="#index" class="back-btn">← Back to Partners</a>
+            <a class="catalogue-btn" href="https://www.mediafire.com/file/erwc2afrmmypr1c/Impressions_-_Major.pdf/file" target="_blank">📘 View Catalogue</a>
+        </div>
+    </div>
+</div>
+
+<!-- TOR VM -->
+<div id="torvm" class="company-page">
+    <div class="company-header">
+        <img src="https://res.cloudinary.com/divddpyuj/image/upload/v1774867972/TorVM_expigz.png" alt="TorVM Logo">
+        <h1>Russia</h1>
+    </div>
+
+    <div class="company-content">
+        <h2>About TorVM</h2>
+        <p>Global leader in dental matrices, wedges, and rings for anatomical restorations.</p>
+
+        <h2>Key Advantages</h2>
+        <ul class="pros">
+            <li>World’s largest matrix selection</li>
+            <li>Excellent anatomical contour</li>
+            <li>High-quality stainless steel</li>
+            <li>Complete system with wedges and rings</li>
+            <li>Cost-effective and CE-certified</li>
+        </ul>
+
+        <h2>Top 3 Products</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://souq.dental/_next/image?url=https%3A%2F%2Fmedia.souq.dental%2Fproducts%2F68e7880318852b8b5f03e60b_images_0.webp&w=640&q=75">
+                <div class="product-info">
+                    <h3>Saddle Matrices</h3>
+                    <p>Optimal adaptation for Class II restorations.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://souq.dental/_next/image?url=https%3A%2F%2Fmedia.souq.dental%2Fproducts%2F68e7913f18852b8b5f043316_images_0.webp&w=640&q=75">
+                <div class="product-info">
+                    <h3>Proxicut Diamond Strips</h3>
+                    <p>Flexible diamond strips for interproximal finishing.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://souq.dental/_next/image?url=https%3A%2F%2Fmedia.souq.dental%2Fproducts%2F68e790e618852b8b5f04303c_images_0.webp&w=640&q=75">
+                <div class="product-info">
+                    <h3>Polishing Discs</h3>
+                    <p>High-quality discs for smooth composite finishing.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="action-row">
+            <a href="#index" class="back-btn">← Back to Partners</a>
+            <a class="catalogue-btn" href="https://www.mediafire.com/file/qyh75gz3qhs4yt6/Matrices_-_TOR_VM.pdf/file" target="_blank">📘 View Catalogue</a>
+        </div>
+    </div>
+</div>
+
+
+<!-- LEONE -->
+<div id="leone" class="company-page">
+    <div class="company-header">
+        <img src="https://res.cloudinary.com/divddpyuj/image/upload/v1774944765/Leone_frnox4.png" alt="Leone Logo">
+        <h1>France</h1>
+    </div>
+
+    <div class="company-content">
+        <h2>About Leone</h2>
+        <p>Leone is a leading European orthodontic manufacturer specializing in expansion screws and precision components.</p>
+
+        <h2>Key Advantages</h2>
+        <ul class="pros">
+            <li>Industry-leading expansion screws</li>
+            <li>High-grade stainless steel</li>
+            <li>Smooth mechanical activation</li>
+            <li>Wide orthodontic range</li>
+            <li>Strong European engineering</li>
+        </ul>
+
+        <h2>Top 3 Products</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://souq.dental/_next/image?url=https%3A%2F%2Fmedia.souq.dental%2Fproducts%2F68e7a6f918852b8b5f04d07d_images_0.webp&w=640&q=75">
+                <div class="product-info">
+                    <h3>Leowire Clasp Wire</h3>
+                    <p>Superior strength and durability.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://souq.dental/_next/image?url=https%3A%2F%2Fmedia.souq.dental%2Fproducts%2F68e7a76a18852b8b5f04d42a_images_0.webp&w=640&q=75">
+                <div class="product-info">
+                    <h3>Micro Sectional Screws</h3>
+                    <p>Precise anchorage for orthodontic appliances.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://souq.dental/_next/image?url=https%3A%2F%2Fmedia.souq.dental%2Fproducts%2F68e7a75018852b8b5f04d36c_images_0.webp&w=640&q=75">
+                <div class="product-info">
+                    <h3>Rapid Palatal Expander</h3>
+                    <p>The world’s most widely used RPE system.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="action-row">
+            <a href="#index" class="back-btn">← Back to Partners</a>
+            <a class="catalogue-btn" href="https://www.mediafire.com/file/5p3susj4b0xz41v/Expanders_-_Leone.pdf/file" target="_blank">📘 View Catalogue</a>
+        </div>
+    </div>
+</div>
+
+
+<!-- SAGEMAX -->
+<div id="sagemax" class="company-page">
+    <div class="company-header">
+        <img src="https://res.cloudinary.com/divddpyuj/image/upload/v1774944322/Segamex_m02yp2.png" alt="Sagemax Logo">
+        <h1>USA</h1>
+    </div>
+
+    <div class="company-content">
+        <h2>About Sagemax</h2>
+        <p>Sagemax is a leading American manufacturer of premium zirconia materials for CAD/CAM dentistry.</p>
+
+        <h2>Key Advantages</h2>
+        <ul class="pros">
+            <li>High-translucency zirconia</li>
+            <li>Excellent strength–esthetics balance</li>
+            <li>Compatible with all milling systems</li>
+            <li>Gradient multilayer options</li>
+            <li>Reliable milling performance</li>
+        </ul>
+
+        <h2>Top 3 Products</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://sagemax.com/wp-content/uploads/2021/05/NexxZr-T-Multi_2.png">
+                <div class="product-info">
+                    <h3>NexxZr+ Multi</h3>
+                    <p>High-translucency multilayer zirconia.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://sagemax.com/wp-content/uploads/2025/07/PressCeramic.jpg">
+                <div class="product-info">
+                    <h3>Press Ceramic</h3>
+                    <p>High-strength lithium disilicate.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://sagemax.com/wp-content/uploads/2025/07/NexxZr-Zirconia.jpg">
+                <div class="product-info">
+                    <h3>Pre-Shaded Zirconia</h3>
+                    <p>Color-stable, efficient milling.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="action-row">
+            <a href="#index" class="back-btn">← Back to Partners</a>
+
+            <div>
+                <a class="catalogue-btn" href="https://www.mediafire.com/file/rqi1jvx20ayxjwo/Lab_Materials_-_Sagemax_disks.pdf/file" target="_blank">📘 Disks</a>
+                <a class="catalogue-btn" href="https://www.mediafire.com/file/lh2f19dcgss5spj/Lab_Materials_-_Sagenax_Press_Ceramic.pdf/file" target="_blank">📘 Press Ceramic</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- COXO -->
+<div id="coxo" class="company-page">
+    <div class="company-header">
+        <img src="https://res.cloudinary.com/divddpyuj/image/upload/v1774944465/Coxo_jurk2q.png" alt="COXO Logo">
+        <h1>China</h1>
+    </div>
+
+    <div class="company-content">
+        <h2>About COXO</h2>
+        <p>COXO is a professional manufacturer of dental handpieces, endodontic motors, curing lights, and clinical dental devices.</p>
+
+        <h2>Key Advantages</h2>
+        <ul class="pros">
+            <li>High-speed and low-speed handpieces</li>
+            <li>Strong torque turbines</li>
+            <li>Ergonomic design</li>
+            <li>Full range of endo motors</li>
+            <li>ISO and CE certified</li>
+        </ul>
+
+        <h2>Top 3 Products</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://coxotec.com/wp-content/uploads/2025/02/1-7-1024x1024.png">
+                <div class="product-info">
+                    <h3>Fiber Optic Handpiece</h3>
+                    <p>Powerful turbine with bright LED illumination.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://coxotec.com/wp-content/uploads/2025/02/16-1024x1024.png">
+                <div class="product-info">
+                    <h3>Air Motors</h3>
+                    <p>Reliable air-driven motors.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://coxotec.com/wp-content/uploads/2025/02/1-7-1024x1024.png">
+                <div class="product-info">
+                    <h3>LED Curing Light</h3>
+                    <p>High-power polymerization.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="action-row">
+            <a href="#index" class="back-btn">← Back to Partners</a>
+            <a class="catalogue-btn" href="https://www.mediafire.com/file/bg68bpughcxfh55/Devices_-_Coxo.pdf/file" target="_blank">📘 View Catalogue</a>
+        </div>
+    </div>
+</div>
+
+
+<!-- WOODPECKER -->
+<div id="woodpecker" class="company-page">
+    <div class="company-header">
+        <img src="https://res.cloudinary.com/divddpyuj/image/upload/v1774946026/Woodpecker_znozcw.png" alt="Woodpecker Logo">
+        <h1>China</h1>
+    </div>
+
+    <div class="company-content">
+        <h2>About Woodpecker</h2>
+        <p>Woodpecker is a global leader in ultrasonic scalers, endodontic devices, and dental equipment.</p>
+
+        <h2>Key Advantages</h2>
+        <ul class="pros">
+            <li>Reliable ultrasonic technology</li>
+            <li>High-performance curing lights</li>
+            <li>Durable and cost-effective devices</li>
+            <li>Widely used in clinics worldwide</li>
+        </ul>
+
+        <h2>Top 3 Products</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://zmngw.oss-cn-shenzhen.aliyuncs.com/uploads/20251031/202c08ef6c2c2bd1615c0318d991daac.jpg">
+                <div class="product-info">
+                    <h3>UDS Ultrasonic Scaler</h3>
+                    <p>Powerful, comfortable scaling with stable vibration.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://zmngw.oss-cn-shenzhen.aliyuncs.com/uploads/20251017/93248549b09fc23642a7409d284836a9.jpg">
+                <div class="product-info">
+                    <h3>Endo Motor with Apex Locator</h3>
+                    <p>Integrated rotary motion and length measurement.</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://zmngw.oss-cn-shenzhen.aliyuncs.com/uploads/20251025/bde81ce5ea88181ae28bab2b98c918da.jpg">
+                <div class="product-info">
+                    <h3>LED Curing Light</h3>
+                    <p>High-intensity polymerization with multiple modes.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="action-row">
+            <a href="#index" class="back-btn">← Back to Partners</a>
+            <!-- No catalogue provided -->
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
